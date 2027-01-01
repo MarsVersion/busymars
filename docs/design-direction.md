@@ -1,4 +1,4 @@
-# Design Direction · v0.2
+# Design Direction · v0.3
 
 ## Art Direction
 
@@ -16,7 +16,8 @@ Die Inhalte bleiben beim Wechsel erhalten. Die Miniaturen zeigen die Layoutidee 
 
 ## Bedienung
 
-- Inhalte direkt in der Arbeitsfläche oder in eindeutig beschrifteten Eingabefeldern ändern.
+- Inhalte direkt in der Arbeitsfläche oder in eindeutig beschrifteten Eingabefeldern ändern. Der Anlass wird über eine kompakte Auswahl mit Eröffnung, Konzert und Veranstaltung gesetzt.
+- Hochformatige Werke bleiben unbeschnitten und behalten ihr Seitenverhältnis. Das Bild wird nicht auf die volle Breite gezwungen.
 - Farben, Schriftgrößen und Abstände werden durch das Layout bestimmt. Keine professionellen Satzwerkzeuge im ersten Test.
 - Layoutwechsel und Mobilvorschau ändern lediglich die Darstellung.
 - Originalbild wird standardmäßig vollständig sichtbar eingesetzt. Motivauswahl und Bildbeschreibung erscheinen nur im Zusammenhang mit Bildern.

@@ -39,5 +39,9 @@ test('both inline scripts parse, UI is offline and unique IDs are present', () =
  assert.equal(scripts.length,2);for(const script of scripts)new vm.Script(script[1]);
  assert.equal(/https?:\/\/|fetch\(|XMLHttpRequest|WebSocket/.test(html),false);
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
- for(const id of ['paper','review','event','image-file','logo-file','status','alt'])assert.ok(ids.includes(id));
+ for(const id of ['paper','review','event','image-file','logo-file','status','alt','paper-err-title','paper-err-date','paper-err-place','paper-err-sender'])assert.ok(ids.includes(id));
+ assert.equal(/<select[\s>]/.test(html),false);
+ assert.match(html,/data-event-choice="opening"/);
+ assert.match(html,/aria-label="Bild entfernen"/);
+ assert.match(html,/aria-label="Logo entfernen"/);
 });
