@@ -4,8 +4,8 @@
 
 Eine Künstlerin hat ein Werkfoto, einen Ausstellungstitel und einen Termin. Busy Mars soll daraus eine Einladung machen, die ihre Handschrift trägt. Sie sieht das Ergebnis beim Bearbeiten und verschickt es über ihr eigenes E-Mail-Konto.
 
-**Stand v0.1 · Konzept**  
-Dieses Repository enthält den Projektplan. Es gibt noch keine installierbare App und keine bestätigten Mail-Integrationen.
+**Stand v0.2 · Designstudie**  
+Der [interaktive Designprototyp](prototypes/studio-v0.2/README.md) ist zur Begutachtung verfügbar. Es gibt noch keine installierbare App und keine bestätigten Mail-Integrationen.
 
 ## Der erste Entwurf
 
@@ -19,6 +19,7 @@ Im ersten Prototyp endet der Ablauf bei der Vorschau. Wir starten mit einer Auss
 | --- | --- |
 | [Project Charter](docs/project-charter.md) | Für wen entwickeln wir Busy Mars? |
 | [Design Principles](docs/design-principles.md) | Wie wenig Bedienung braucht ein guter Entwurf? |
+| [Design Direction v0.2](docs/design-direction.md) | Wie sehen Oberfläche und Layoutfamilien aus? |
 | [Product Requirements](docs/product-requirements.md) | Was muss zuverlässig funktionieren? |
 | [Roadmap](docs/roadmap.md) | Was bauen wir zuerst? |
 | [Testplan](docs/validation.md) | Welche Ergebnisse rechtfertigen den nächsten Schritt? |
