@@ -1,11 +1,11 @@
 # Roadmap
 
-Stand v0.3 · Designstudie verfeinert. Die Reihenfolge richtet sich nach den größten Risiken.
+Stand v0.4 · Designstudie verfeinert. Die Reihenfolge richtet sich nach den größten Risiken.
 
 ## 01 · Gestaltung und Machbarkeit parallel prüfen
 
 - [ ] **BM-01** Ein fiktives Beispiel mit Hochformat, langem Titel und fehlendem Logo vorbereiten. Eine zweite Fassung ohne Bild ergänzen.
-- [ ] **BM-02** Einen klickbaren Entwurf für eine Eröffnung mit drei Layoutfamilien erstellen. Die [Designstudie](../prototypes/studio-v0.2/README.md) ist in v0.3 verfeinert. Sechs Modelltests sind bestanden. Browserprüfung von P01 bis P05 ist für den Prototyp erfolgt; der Usability-Test bleibt offen.
+- [ ] **BM-02** Einen klickbaren Entwurf für eine Eröffnung mit drei Layoutfamilien erstellen. Die [Designstudie](../prototypes/studio-v0.2/README.md) ist in v0.4 verfeinert. Sechs Modelltests sind bestanden. Browserprüfung von P01 bis P05 ist für den Prototyp erfolgt; der Usability-Test bleibt offen.
 - [ ] **BM-03** Den [Usability-Test](validation.md) durchführen. Beobachtete Hürden vor weiteren Funktionen beheben.
 - [ ] **BM-04** Dieselbe Einladung als HTML und Text erzeugen. Mit simuliertem Mailtransport Abbruch und Wiederaufnahme testen.
 - [ ] **BM-05** Den ersten Mailanbieter anhand der Testgruppe auswählen. Anmeldung, Größenlimits, Versandgrenzen und Abmeldung untersuchen.

@@ -14,7 +14,7 @@
 
 ## Gestaltung mit wenigen Entscheidungen
 
-- Drei Varianten im ersten Test. **Minimal** betont Typografie und Reduktion. **Editorial** verwendet asymmetrische Typografie und eine klare Hierarchie. **Image First** gibt dem Werk Raum. Details in [Design Direction v0.3](design-direction.md).
+- Drei Varianten im ersten Test. **Minimal** betont Typografie und Reduktion. **Editorial** verwendet asymmetrische Typografie und eine klare Hierarchie. **Image First** gibt dem Werk Raum. Details in [Design Direction v0.4](design-direction.md).
 - Ein Wechsel übernimmt alle Inhalte. Schriftgrößen, Abstände und Umbrüche folgen dem gewählten Layout.
 - Eine lange Überschrift darf umbrechen. Datum und Ort bleiben auch ohne geladene Bilder als Text lesbar.
 - Ein Hochformat darf das Werk nicht unbemerkt beschneiden. Bildausschnitte brauchen eine bewusste Entscheidung.

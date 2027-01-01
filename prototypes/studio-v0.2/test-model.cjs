@@ -13,13 +13,13 @@ test('P01: initial example has all required content', () => {
 test('P02/P03: text, image, logo, and alt description survive all layout and size changes', () => {
  const m=create();
  for(const [key,value] of Object.entries({title:'Ein sehr langer Titel / 전시 제목',sender:'Test Studio',date:'14. Mai · 19:30',place:'Berlin'})) assert.equal(m.set(key,value),true);
- m.setMedia('image','blob:image');m.set('alt','Abstraktes Werk');m.setMedia('logo','blob:logo');
+ m.setMedia('image','blob:image');m.set('alt','Abstraktes Werk');m.setMedia('logo','blob:logo');m.set('geometry',false);
  const original=m.snapshot();
  for(const layout of ['minimal','editorial','image']){
    assert.equal(m.set('layout',layout),true);
    for(const device of ['mobile','desktop']){
      m.set('device',device);const s=m.snapshot();
-     for(const key of ['title','sender','date','place','image','logo','alt']) assert.equal(s[key],original[key]);
+     for(const key of ['title','sender','date','place','image','logo','alt','geometry']) assert.equal(s[key],original[key]);
    }
  }
 });
@@ -39,7 +39,7 @@ test('both inline scripts parse, UI is offline and unique IDs are present', () =
  assert.equal(scripts.length,2);for(const script of scripts)new vm.Script(script[1]);
  assert.equal(/https?:\/\/|fetch\(|XMLHttpRequest|WebSocket/.test(html),false);
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
- for(const id of ['paper','review','event','image-file','logo-file','status','alt','paper-err-title','paper-err-date','paper-err-place','paper-err-sender'])assert.ok(ids.includes(id));
+ for(const id of ['paper','review','event','image-file','logo-file','status','alt','paper-err-title','paper-err-date','paper-err-place','paper-err-sender','panel-toggle','content-panel','zoom-fit','zoom-in','zoom-out','geometry-toggle'])assert.ok(ids.includes(id));
  assert.equal(/<select[\s>]/.test(html),false);
  assert.match(html,/data-event-choice="opening"/);
  assert.match(html,/aria-label="Bild entfernen"/);
