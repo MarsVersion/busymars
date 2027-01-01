@@ -8,7 +8,7 @@ Alle Punkte sind Anforderungen. Die Umsetzung steht aus.
 | --- | --- | --- |
 | P01 | Einladung beginnen | Ein Beispiel lässt sich ohne Registrierung oder Kontoeinrichtung bearbeiten. |
 | P02 | Inhalte ändern | Titel, Datum, Uhrzeit, Ort, Absender und optionales Bild erscheinen sofort in der Vorschau. |
-| P03 | Gestaltung wechseln | Beide Layouts übernehmen Bild, Alternativtext, Logo und Text ohne Verlust. |
+| P03 | Gestaltung wechseln | Alle drei Layoutfamilien übernehmen Bild, Alternativtext, Logo und Text ohne Verlust. |
 | P04 | Ergebnis prüfen | Bei 320 und 640 Pixel Breite bleiben lange Titel und Ortsangaben vollständig lesbar. |
 | P05 | Fehler korrigieren | Fehlende Pflichtangaben werden direkt am Feld erklärt. Korrekturen erhalten alle übrigen Eingaben. |
 
